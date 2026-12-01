@@ -1,12 +1,12 @@
-import React, { useEffect, useState } from "react";
-import { projectsData, projectsNav } from "./Data";
+import React, {useEffect, useState} from "react";
+import {projectsData, projectsNav} from "./Data";
 import WorksItems from "./WorksItems";
-import { ChevronDown, ChevronUp } from "lucide-react";
+import {ChevronDown, ChevronUp} from "lucide-react";
 
 const Work = () => {
   const ITEMS_INICIAL = 3;
   const [visibleCount, setVisibleCount] = useState(ITEMS_INICIAL);
-  const [item, setItem] = useState({ name: "todos" });
+  const [item, setItem] = useState({name: "todos"});
   const [projects, setProjects] = useState([]);
   const [active, setActive] = useState(0);
 
@@ -27,7 +27,7 @@ const Work = () => {
   }, [item]);
 
   const handleClick = (e, index) => {
-    setItem({ name: e.target.textContent.toLowerCase() });
+    setItem({name: e.target.textContent.toLowerCase()});
     setActive(index);
   };
 
@@ -49,9 +49,9 @@ const Work = () => {
               transition-all duration-300
               cursor-pointer
               ${active === index
-                ? "bg-[var(--button-color)] text-[var(--container-color)] shadow-lg"
-                : "bg-[var(--card-color)] text-[var(--text-color)] hover:bg-[var(--hover-color)]"
-              }
+              ? "bg-[var(--button-color)] text-[var(--container-color)] shadow-lg"
+              : "bg-[var(--card-color)] text-[var(--text-color)] hover:bg-[var(--hover-color)]"
+            }
             `}
           >
             {navItem.name}
@@ -62,7 +62,7 @@ const Work = () => {
       {/* Grid */}
       <div className="grid gap-6 grid-cols-[repeat(auto-fit,minmax(260px,1fr))] max-w-[1200px] mx-auto px-4 sm:px-6">
         {projects.slice(0, visibleCount).map((item) => (
-          <WorksItems item={item} key={item.id} />
+          <WorksItems item={item} key={item.id}/>
         ))}
       </div>
 
@@ -87,7 +87,7 @@ const Work = () => {
 
                 document
                   .getElementById("proyectos")
-                  ?.scrollIntoView({ behavior: "smooth" });
+                  ?.scrollIntoView({behavior: "smooth"});
               }}
               className="btn-ghost inline-flex items-center gap-2"
             >

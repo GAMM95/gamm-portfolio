@@ -1,6 +1,6 @@
 import HandSVG from "../../assets/icons/hand.svg";
 import FileSVG from "../../assets/icons/files.svg";
-import CV_GAMM from "../../assets/doc/CV_JhonatanMantilla.pdf";
+import CV_GAMM from "../../assets/doc/CV_Jhonatan_Mantilla.pdf";
 import { Typewriter } from "react-simple-typewriter";
 
 const Data = () => {
@@ -12,7 +12,7 @@ const Data = () => {
       {/* Titulo Nombre */}
       <h1 className="text-3xl lg:text-5xl font-semibold mb-5 flex justify-center lg:justify-start items-center gap-2">
         Jhonatan Mantilla
-        <img src={HandSVG} className="hidden sm:inline w-8 h-8" alt="hand" />
+        <img src={HandSVG} className="hidden sm:inline w-8 h-8" alt="saludo" />
       </h1>
 
       {/* Subtitulo Ingeniero - Desarrollador */}
@@ -21,10 +21,9 @@ const Data = () => {
           words={[
             "Backend Developer",
             "Java & Spring Boot",
-            "API REST Designer",
-            "Angular & React",
-            "Python & Machine Learning",
-            "Flutter Developer",
+            "REST API Developer",
+            "Software Engineer",
+            "Database Design",
           ]}
           loop
           cursor
@@ -37,14 +36,20 @@ const Data = () => {
 
       {/* Descripción */}
       <p className="max-w-xl mb-4 text-justify">
-        Ingeniero de <strong>sistemas y minas</strong> con enfoque en{" "}
-        <strong>desarrollo backend</strong>. Especializado en construir APIs
-        robustas con <strong>Java / Spring Boot</strong> y bases de datos
-        relacionales. Complemento con frontend en React, Angular y Tailwind CSS,
-        y desarrollo móvil con Flutter.{" "}
-        <br />
-        Me interesa construir soluciones de software con código limpio,
-        arquitecturas mantenibles y buenas prácticas de desarrollo.
+        Ingeniero de <strong>Sistemas</strong>, con formación en
+        <strong> Ingeniería de Minas</strong> y enfoque en
+        <strong> desarrollo Backend</strong>. Especializado en el
+        diseño y desarrollo de APIs REST utilizando
+        <strong> Java y Spring Boot</strong>, así como en la gestión
+        de bases de datos relacionales.
+
+        <br /><br />
+
+        Complemento mis conocimientos Backend con tecnologías
+        Frontend como React y Angular, además de Python para la
+        automatización de procesos. Me interesa construir soluciones
+        de software robustas, aplicando código limpio, arquitecturas
+        mantenibles y buenas prácticas de desarrollo.
       </p>
 
       {/* Boton de descargar CV */}

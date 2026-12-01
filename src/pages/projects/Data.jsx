@@ -5,6 +5,8 @@ import apiwine from "../../assets/thumbnails/APIWine.png"
 import apivet from "../../assets/thumbnails/Apivet1.png"
 import apihotel from "../../assets/thumbnails/APIHotel.png"
 import apirentas from "../../assets/thumbnails/APIRentas.png"
+import tukuyrikuy from "../../assets/thumbnails/tukuyrikuy.png"
+import apiti from "../../assets/thumbnails/APITI.png"
 
 import inc1 from "../../assets/screenshots/incidencias/incidencias1.png"
 import inc2 from "../../assets/screenshots/incidencias/incidencias2.png"
@@ -29,7 +31,7 @@ import port_pred from "../../assets/screenshots/predihipertension/predihipertens
 export const projectsData = [
   {
     id: 1,
-    media: [{ type: "image", src: apihotel }],
+    media: [{type: "image", src: apihotel}],
     date: "2025-09-22",
     title: 'APIRest – Cadena Hotelera',
     technologies: 'Java 17 - Spring Boot - Spring Data JPA - PostgreSQL',
@@ -40,13 +42,13 @@ export const projectsData = [
   {
     id: 2,
     media: [
-      { type: 'image', src: inc1 },
-      { type: 'image', src: inc2 },
-      { type: 'image', src: inc3 },
-      { type: 'image', src: inc4 },
-      { type: 'image', src: inc5 },
-      { type: 'image', src: inc6 },
-      { type: 'image', src: inc7 },
+      {type: 'image', src: inc1},
+      {type: 'image', src: inc2},
+      {type: 'image', src: inc3},
+      {type: 'image', src: inc4},
+      {type: 'image', src: inc5},
+      {type: 'image', src: inc6},
+      {type: 'image', src: inc7},
     ],
     date: "2024-10-11",
     title: 'Sistema de Gestión de Incidencias Informáticas',
@@ -59,7 +61,7 @@ export const projectsData = [
   {
     id: 3,
     media: [
-      { type: "image", src: port_pred }
+      {type: "image", src: port_pred}
     ],
     date: "2024-07-21",
     title: "PrediHipertension",
@@ -91,30 +93,8 @@ export const projectsData = [
     // demo: 'http://200.233.44.136/consulta_transporte/',
     description: 'Sistema web para inspectores de tránsito de la Municipalidad de La Esperanza. Permite consultar tarjetas de circulación vigentes, papeletas pendientes y paraderos asignados ingresando la placa del vehículo menor motorizado.'
   },
-  // {
-  //   id: 6,
-  //   image: conversor,
-  //   date: "2022-08-01",
-  //   title: 'Conversor de unidades',
-  //   technologies: 'Java 8',
-  //   category: 'Otros',
-  //   github: 'https://github.com/GAMM95/Conversor_Unidades',
-  //   demo: installer1,
-  //   description: 'Programa de escritorio que ha sido desarrollado utilizando Apache NetBeans 18 con Java Swing.  Esta aplicación permite a los usuarios convertir divisas y otras unidades, como temperatura, peso, longitud, superficie y volumen. Su funcionalidad es simple y efectiva: los usuarios ingresan un valor numérico y seleccionan la unidad base correspondiente. Luego, al elegir la unidad de cambio, el programa realiza automáticamente el cálculo y muestra el nuevo valor convertido.'
-  // },
-  // {
-  //   id: 7,
-  //   image: encriptador,
-  //   date: "2022-05-21",
-  //   title: 'Encriptador de textos',
-  //   technologies: 'HTML - CSS - JavaScript',
-  //   category: 'Otros',
-  //   github: 'https://github.com/GAMM95/challengeONE_encriptador',
-  //   demo: 'https://gamm95.github.io/challengeONE_encriptador/',
-  //   description: 'Este Challenge consiste en crear una página web que pueda encriptar y desencriptar un texto ingresado por el usuario y mostrar dicho texto de forma encriptada o desencriptada. Challenge creado con los conocimientos adquiridos durante el curso de "Principiante En Programación".'
-  // },
   {
-    id: 9,
+    id: 6,
     // status: "en_progreso",
     date: "2025-12-12",
     image: apiwine,
@@ -126,7 +106,7 @@ export const projectsData = [
     description: 'API REST para la gestión de una tienda de vinos: compras, control de stock multi-sucursal y proceso de ventas. Arquitectura desacoplada con DTOs y persistencia en MySQL mediante Spring Data JDBC.'
   },
   {
-    id: 10,
+    id: 7,
     date: "2024-10-18",
     image: apirentas,
     title: 'APIRest - Sistema de Rentas Tributario',
@@ -137,17 +117,17 @@ export const projectsData = [
     description: 'API REST para la gestión tributaria municipal: contribuyentes, cálculo de rentas, obligaciones fiscales y seguimiento de pagos. Acceso eficiente a SQL Server con Spring Data JDBC y control de operaciones fiscales por rol.'
   },
   {
-    id: 11,
+    id: 8,
     media: [
-      { type: 'image', src: vin1 },
-      { type: 'image', src: vin3 },
-      { type: 'image', src: vin4 },
-      { type: 'image', src: vin5 },
-      { type: 'image', src: vin6 },
-      { type: 'image', src: vin8 },
-      { type: 'image', src: vin9 },
-      { type: 'image', src: vin10 },
-      { poster: portada_vin },
+      {type: 'image', src: vin1},
+      {type: 'image', src: vin3},
+      {type: 'image', src: vin4},
+      {type: 'image', src: vin5},
+      {type: 'image', src: vin6},
+      {type: 'image', src: vin8},
+      {type: 'image', src: vin9},
+      {type: 'image', src: vin10},
+      {poster: portada_vin},
     ],
     date: "2026-01-25",
     title: 'Viña Cascas',
@@ -158,17 +138,37 @@ export const projectsData = [
     description: 'Aplicación web full-stack para una tienda de vinos. Gestiona productos, categorías, precios, pedidos y ventas desde una interfaz construida en Angular con Bootstrap, consumiendo la API REST de Viña Cascas.'
   },
   {
-    id: 12,
-    media: [{ type: "image", src: apivet }],
+    id: 9,
+    media: [{type: "image", src: apivet}],
     date: "2026-05-15",
-    status: "en_progreso",
+    status: "en_pausa",
     title: 'APIRest - Clínica Veterinaria',
     technologies: 'Java 21 - Spring Boot 4.0.6 - JPA/Hibernate - SQL Server',
     category: 'APIs',
     github: 'https://github.com/GAMM95/veterinaria_api.git',
-    // demo: 'https://api-wine.herokuapp.com/',
-    description: 'API REST en desarrollo para la gestión integral de una clínica veterinaria: pacientes, historiales, medicamentos, prescripciones y facturación. Implementa OAuth 2.0 con Google, Spring Security y control de acceso por roles sobre SQL Server.'
-  }
+    description: 'API REST para la gestión de una clínica veterinaria, orientada a la administración de pacientes, historiales clínicos, medicamentos, prescripciones y facturación.'
+  },
+  {
+    id: 10,
+    media: [{type: "image", src: tukuyrikuy}],
+    date: "2026-10-23",
+    title: 'TUKUYRICUY 2026 – Sistema de procesamiento de evaluaciones',
+    technologies: 'Python - Pandas - OpenPyXL - Microsoft Excel',
+    category: 'Otros',
+    github: 'https://github.com/GAMM95/tukuyrikuy_salida_2026.git',
+    description: 'Sistema de procesamiento y análisis de datos desarrollado para la Evaluación de Salida TUKUYRICUY 2026 de la UGEL 02 – La Esperanza. Automatiza la lectura, validación y procesamiento de resultados de evaluaciones en cinco áreas curriculares. Genera bases de datos procesadas, reportes generales consolidados y reportes individuales por institución educativa.'
+  },
+  {
+    id: 11,
+    media: [{type: "image", src: apiti}],
+    date: "2026-11-15",
+    status: "en_progreso",
+    title: 'APIRest - Gestión TI',
+    technologies: 'Java 25 - Spring Boot 4.1.3 - JPA/Hibernate - SQL Server',
+    category: 'APIs',
+    github: 'https://github.com/GAMM95/gestion_ti_api.git',
+    description: 'API REST orientada a centralizar la gestión de tecnologías de información de una organización, integrando los módulos de Organización, Patrimonio, Helpdesk y Mantenimiento. El proyecto busca facilitar la administración de personas, áreas y cargos, el control de bienes patrimoniales, la gestión y seguimiento de incidencias, así como la planificación del mantenimiento preventivo y correctivo de los activos tecnológicos.'
+  },
 ];
 
 export const projectsNav = [
